@@ -18,3 +18,5 @@ http://www.runoob.com/vue2/vue-tutorial.html
 http://www.0730ce.com/content-365582-1.html
 
 阮一峰的网络日志 http://www.ruanyifeng.com/blog/2015/03/react.html
+
+淘宝 NPM 镜像 https://npm.taobao.org/
