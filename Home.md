@@ -13,6 +13,7 @@ https://developer.mozilla.org/zh-CN/docs/Web/API/WebGL_API
 
 vue： https://vuefe.cn/v2/guide/
 weex https://weex-project.io/cn/guide/
+模拟  ； http://dotwe.org/vue/
 
 http://www.runoob.com/vue2/vue-tutorial.html
 
