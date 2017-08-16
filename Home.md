@@ -12,6 +12,7 @@ ibm  https://www.ibm.com/developerworks/cn/java/
 https://developer.mozilla.org/zh-CN/docs/Web/API/WebGL_API
 
 vue： https://vuefe.cn/v2/guide/
+weex https://weex-project.io/cn/guide/
 
 http://www.runoob.com/vue2/vue-tutorial.html
 
