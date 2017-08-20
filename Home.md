@@ -30,3 +30,7 @@ web 前端开发 http://www.css88.com/archives/tag/jsx%E8%AF%AD%E6%B3%95
 
 
 jquery 插件 http://www.jq22.com/jquery%E8%BE%93%E5%85%A5-1-jq
+
+页面自适应  http://www.ruanyifeng.com/blog/2012/05/responsive_web_design.html
+           http://www.cocoachina.com/webapp/20151110/14148.html
+           http://www.cnblogs.com/qieguo/p/5421252.html
