@@ -38,4 +38,4 @@ jquery 插件 http://www.jq22.com/jquery%E8%BE%93%E5%85%A5-1-jq
            http://www.cocoachina.com/webapp/20151110/14148.html
 
 
-
+http://www.cnblogs.com/lhb25/p/docs-guides-front-end-developers.html
