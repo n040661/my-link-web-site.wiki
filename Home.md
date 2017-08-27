@@ -42,3 +42,4 @@ http://www.cnblogs.com/lhb25/p/docs-guides-front-end-developers.html
 https://segmentfault.com/a/1190000002525359
 https://segmentfault.com/a/1190000007062464
 http://www.cnblogs.com/yexiaochai/p/4901341.html
+http://www.cnblogs.com/xbcq/p/5362805.html
